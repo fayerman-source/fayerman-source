@@ -6,6 +6,16 @@ Attorney and software engineer building AI tools.
 
 ### Hackathons
 
+💵 **[Veritas](https://github.com/Namantyagi2727/veritas)**: Agentic Finance Hack, New York, Dec 2026  
+*Staged funding released only when an official record shows the milestone was met.*
+
+Built on a four-person team with Naman Tyagi, Khyati Thapliyal and Arnab Das. My part was the term sheet: each payment condition names the official source, the entry in it, and what that entry must show, in a structured file that the software runs on. Evidence is found and quoted by AI agents, the amount is calculated by code, and a person approves every release. It runs on a sandbox ledger with no real money. [Demo video](https://youtu.be/peJ_bj083-k).
+
+🏠 **[Coverage X-Ray](https://github.com/fayerman-source/coverage-xray)**: Agents of Risk, New York, Dec 2026  
+*A first-pass coverage call on a home-insurance claim, with every clause shown.*
+
+A coverage call is drafted for the adjuster, with each policy clause relied on and the payout math shown. Unclear claims are routed to a human. All policy and claim data is synthetic.
+
 🔬 **[Five Sigma Review](https://github.com/fayerman-source/five-sigma-review)**: Gemini 4 NYC Hackathon, Nov 2026  
 *First-pass legal document review, with uncertain calls routed to a human reviewer.*
 
