@@ -6,6 +6,11 @@ Attorney and software engineer building AI tools.
 
 ### Hackathons
 
+🛒 **[Chosen](https://github.com/fayerman-source/chosen)**: Madison Avenue: The Media and Advertising Hackathon, New York, Dec 2026  
+*A focus group of AI shoppers, with a legal check on every offer change.*
+
+Ten synthetic shoppers each choose between two test stores, with one fact changed at a time. My build was the legal layer. Arnab Das built the remaining stack. Counsel reviewed every proposed offer against 18 advertising rules based on FTC regulations and guides. An offer like "Was $175, now $130. Today only!" was blocked because the shoe had always cost $145 (a fictitious former price under the FTC's pricing guides). [How Counsel is evaluated](https://github.com/fayerman-source/chosen/blob/main/counsel/EVAL.md). [Demo video](https://youtu.be/zG2OfqkA0M4).
+
 💵 **[Veritas](https://github.com/Namantyagi2727/veritas)**: Agentic Finance Hack, New York, Dec 2026  
 *Staged funding released only when an official record shows the milestone was met.*
 
